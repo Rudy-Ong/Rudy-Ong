@@ -41,6 +41,28 @@ model marks it during recognition — devoiced high vowels are upper-cased in th
 
 ### 🛠 Building
 
+**[onchou 音調 — pitch-accent & devoicing trainer](https://rudy-ong.github.io/#onchou)** · JavaScript · VOICEVOX Nemo
+You read a word inside a short sentence while your pitch is drawn live over a natural model
+voice, karaoke-style. Each mora turns green or red. The model voices come from the
+**[VOICEVOX Nemo](https://voicevox.hiroshiba.jp/nemo/)** engine: all 1,924 sentences were
+rendered once in nine voices, so the app needs no server. Your rises and falls are judged
+against the range of every same-gender voice, not one speaker. Recent work:
+
+- **Speech rate 0.25×–1.25×.** On the site the browser stretches the clip and keeps the pitch.
+  With the local coach server running, VOICEVOX renders each speed itself (`speedScale`).
+  At 0.25× the durations come out exactly 4× and the pitch plan is unchanged.
+- **VOICEVOX 0.26 support.** The new Nemo engine labels every talk style `streaming_talk`.
+  Without a fix, the coach's voice list came back empty and the coach never appeared,
+  with no error shown.
+- **Accent-type drill.** You can filter words by accent type (heiban / atamadaka / nakadaka /
+  odaka) and combine that with the devoicing drill. The pitch graph shows before you record.
+  Takes are recorded only inside the time bar, so the microphone's start-up click no longer
+  shifts your first mora.
+
+Everything runs in the browser, so your recording stays on your device.
+[Try it →](https://rudy-ong.github.io/onchou/) · original project:
+[bagustris/onchou](https://github.com/bagustris/onchou)
+
 **[Flash_Card_App](https://github.com/Rudy-Ong/Flash_Card_App)** · JavaScript
 A spaced-repetition flashcard app — the practical counterpart to the language-learning
 side of my research interests.
@@ -140,9 +162,9 @@ whole daily build has zero npm dependencies.
 
 <br>
 
-**Research** · PyTorch · ASR · Japanese phonetics · phone-level modelling · CAPT
+**Research** · PyTorch · ASR · Japanese phonetics · phone-level modelling · pitch accent · CAPT
 
-**Building** · Python · JavaScript · Node · Gradio · Git / GitHub Actions
+**Building** · Python · JavaScript · Node · Gradio · VOICEVOX · Docker · Git / GitHub Actions
 
 <!-- Trim or extend this to what you actually reach for. -->
 
