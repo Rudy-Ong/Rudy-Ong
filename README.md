@@ -59,10 +59,6 @@ against the range of every same-gender voice, not one speaker. Recent work:
   Takes are recorded only inside the time bar, so the microphone's start-up click no longer
   shifts your first mora.
 
-Everything runs in the browser, so your recording stays on your device.
-[Try it →](https://rudy-ong.github.io/onchou/) · original project:
-[bagustris/onchou](https://github.com/bagustris/onchou)
-
 **[Flash_Card_App](https://github.com/Rudy-Ong/Flash_Card_App)** · JavaScript
 A spaced-repetition flashcard app — the practical counterpart to the language-learning
 side of my research interests.
